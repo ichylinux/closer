@@ -1,4 +1,6 @@
 require 'capybara'
+require_relative 'capybara_patch'
+
 Capybara.default_selector = :css
 Capybara.server = :puma, {Silent: true} if defined?(Puma)
 

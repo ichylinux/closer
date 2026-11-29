@@ -1,4 +1,8 @@
 # 0.18.4
+Release Date: 2026-11-29
+* capybara patch
+
+# 0.18.4
 Release Date: 2026-10-10
 * cucunber-10
 
